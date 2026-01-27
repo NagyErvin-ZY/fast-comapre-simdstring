@@ -1,0 +1,11 @@
+build/
+results/*.csv
+results/*.png
+
+# Node
+node_modules/
+bindings/node/build/
+bindings/node/include/
+bindings/node/package-lock.json
+*.node
+bench/

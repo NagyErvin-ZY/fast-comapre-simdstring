@@ -8,4 +8,13 @@ bindings/node/build/
 bindings/node/include/
 bindings/node/package-lock.json
 *.node
-bench/
+
+# Benchmark harness: sources are tracked; data, results, builds and fetched dependencies are not
+bench/data/
+bench/out/
+bench/.venv/
+bench/third_party/
+bench/scale/data/
+bench/scale/out/
+bench/scale/gen
+bench/scale/pipeline
